@@ -1,0 +1,14 @@
+<svg width="43" height="43" viewBox="0 0 43 43" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="21.2075" cy="21.116" r="20" fill="white" stroke="#FA8C00" stroke-width="2"/>
+<g clip-path="url(#clip0_4459_3680)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12.9082 26.8311H29.918V30.778H12.9082V26.8311Z" fill="#FA8C00"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12.6816 23.7013L21.232 10.5945L29.937 23.7013H12.6816Z" fill="#FF8C00"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M29.8115 25.8224L31.8024 14.2471L14.873 25.3645L29.8115 25.8224Z" fill="#EDA500"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12.618 25.7529L10.7075 14.1912L26.5194 25.7529H12.618Z" fill="#FEC400"/>
+</g>
+<defs>
+<clipPath id="clip0_4459_3680">
+<rect width="21.2281" height="21.2281" fill="white" transform="translate(10.5933 10.502)"/>
+</clipPath>
+</defs>
+</svg>

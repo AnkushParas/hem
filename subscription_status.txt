@@ -1,0 +1,19 @@
+Users Subscription Status
+
+1: Redeem Code Subscription (subscription_status = trial and is_subscription = 7days)
+
+2: Admin Free Monthly Subscription (subscription_status = trial and is_subscription = monthly)
+
+3: Admin Free Yearly Subscription (subscription_status = trial and is_subscription = yearly)
+
+4: Paid Monthly Subscription (subscription_status = subscription and is_subscription = monthly)
+
+5: Paid Yearly Subscription (subscription_status = subscription and is_subscription = yearly)
+
+6: Paid Monthly Free Trial Subscription (subscription_status = subscription trial and is_subscription = monthly)
+
+7: Paid Yearly Free Trial Subscription (subscription_status = subscription trial and is_subscription = yearly)
+
+8: Gift Code Monthly Subscription (subscription_status = gift code and is_subscription = monthly)
+
+9: Gift Code Yearly Subscription (subscription_status = gift code and is_subscription = yearly)

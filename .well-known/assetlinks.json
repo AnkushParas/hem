@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.highenergymind",
+      "sha256_cert_fingerprints": [
+        "9B:53:9F:3F:84:C8:ED:A9:21:B1:CE:24:15:5F:CA:09:F6:81:CF:0F:8E:37:93:B6:F4:6E:00:52:76:02:0F:B0",
+        "BC:22:C1:62:AF:96:C5:0F:37:81:58:1C:52:98:60:5E:D6:8C:9A:DC:2B:02:0D:B9:85:7B:47:CF:F9:02:82:5F",
+        "8A:19:97:5B:E7:4B:FB:44:AB:05:86:C4:54:A7:35:7F:37:FA:2E:7C:01:B3:F0:FA:78:B9:68:20:CA:BB:0F:42",
+        "E2:29:0E:F6:39:19:4A:49:E6:56:A8:AD:CA:3C:97:9B:1A:3A:8A:07:DF:9B:AA:3D:4E:32:27:1A:BC:B2:B4:6A"
+      ]
+    }
+  }
+]

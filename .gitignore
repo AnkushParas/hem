@@ -1,0 +1,73 @@
+
+# Laravel
+/vendor
+/node_modules
+/public/hot
+/public/storage
+/public/assets/files/*
+/storage/*.key
+/storage/app/public
+/storage/debugbar
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*.php
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Firebase credentials
+*firebase-adminsdk*.json
+*service-account*.json
+**/firebase-credentials*.json
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Composer
+composer.phar
+
+# NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# PHPUnit
+.phpunit.result.cache
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Database dumps
+*.sql
+*.sqlite
+
+# AWS
+.aws/
+
+# Coverage
+coverage/
+.clover/
