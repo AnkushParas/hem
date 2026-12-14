@@ -797,7 +797,7 @@ class Controller extends BaseController
             'message' => $arrayToSend
         ];
     
-        $response = \Illuminate\Support\Facades\Http::withHeaders([
+        $response = \Illuminate\Support\Facades\Http::timeout(0)->connectTimeout(0)->withHeaders([
             'Authorization' => 'Bearer ' . $jwt,
             'Content-Type' => 'application/json',
         ])->post($url, $payload);

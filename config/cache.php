@@ -2,6 +2,8 @@
 
 use Illuminate\Support\Str;
 
+$cachePrefix = env('CACHE_PREFIX', Str::slug(env('APP_NAME', 'laravel'), '_').'_cache');
+
 return [
 
     /*
@@ -105,6 +107,7 @@ return [
     |
     */
 
-    'prefix' => env('CACHE_PREFIX', Str::slug(env('APP_NAME', 'laravel'), '_').'_cache'),
+    // Laravel 10 appended this separator inside Redis/Memcached/DynamoDB stores.
+    'prefix' => ! empty($cachePrefix) ? $cachePrefix.':' : '',
 
 ];

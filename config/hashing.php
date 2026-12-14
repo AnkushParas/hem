@@ -17,6 +17,9 @@ return [
 
     'driver' => 'bcrypt',
 
+    // Preserve Laravel 10 behavior when a stored password uses an older cost.
+    'rehash_on_login' => false,
+
     /*
     |--------------------------------------------------------------------------
     | Bcrypt Options

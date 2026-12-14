@@ -18,11 +18,21 @@ class Localization
      */
     public function handle(Request $request, Closure $next)
     {
+        $locale = null;
          if ( Auth::check() && ( Auth::user()->id > 0 ) ) { 
-            App::setLocale( Auth::user()->language );
+            $locale = Auth::user()->language;
         } else if ( $request->hasHeader("Accept-Language" ) ) { 
-            App::setLocale( $request->header("Accept-Language", 'en'));
-        } 
+            $locale = $request->header("Accept-Language", 'en');
+        }
+
+        if ($locale !== null) {
+            // Language lists previously used fallback translations. Updated Carbon
+            // rejects them as locale names, so preserve that fallback behavior.
+            if (! preg_match('/^[a-zA-Z0-9_@.\-]+$/D', $locale)) {
+                $locale = config('app.fallback_locale');
+            }
+            App::setLocale($locale);
+        }
         
         return $next($request);
     }

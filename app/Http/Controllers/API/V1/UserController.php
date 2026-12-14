@@ -698,7 +698,7 @@ class UserController extends Controller
                         ]
                     ]);
                     */
-                    $completeUrl = 'https://'.env("AWS_BUCKET","hemappaffirmationstorage").'.s3.'.env("AWS_REGION","eu-central-1").'.'.$amazonUrl;
+                    $completeUrl = 'https://'.env("AWS_BUCKET","hemappaffirmationstorage").'.s3.'.env("AWS_DEFAULT_REGION","eu-central-1").'.'.$amazonUrl;
                     
                     $trackDetail = array();
                     
