@@ -1814,13 +1814,13 @@ class ApiController extends Controller
         $start = Carbon::createFromFormat('H:i', $startTime);
         $end = Carbon::createFromFormat('H:i', $endTime);
         
-        $totalDuration = $start->diffInMinutes($end);
+        $totalDuration = (int) $start->diffInMinutes($end, true);
         
         $interval = $totalDuration / ($count + 1);
         
         $times = [];
         for ($i = 1; $i <= $count; $i++) {
-            $times[] = $start->copy()->addMinutes($interval * $i)->format('H:i');
+            $times[] = $start->copy()->addMinutes((int) ($interval * $i))->format('H:i');
         }
         
         return $times;

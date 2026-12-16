@@ -154,7 +154,7 @@ class User extends Authenticatable implements JWTSubject
                 if ($now > $last) {
                     $daysRemaining = 0;
                 } else {
-                    $daysRemaining = $endDate->diffInDays($currentDate);
+                    $daysRemaining = (int) $endDate->diffInDays($currentDate, true);
                 }
 
                

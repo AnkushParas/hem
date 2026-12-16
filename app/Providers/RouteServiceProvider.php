@@ -54,10 +54,6 @@ class RouteServiceProvider extends ServiceProvider
                 ->middleware(['api', 'api_version:v1'])
                 ->namespace($this->apiNamespace)
                 ->group(base_path('routes/api_v1.php'));
-            Route::prefix('api/v2')
-                ->middleware(['api', 'api_version:v2'])
-                ->namespace($this->apiNamespace)
-                ->group(base_path('routes/api_v2.php'));    
                 
              Route::middleware('web')
                 ->namespace($this->namespace)
